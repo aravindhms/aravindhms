@@ -57,78 +57,57 @@
 
 ## 📂 Featured Projects
 
-### 🛠️ [unixutils](https://github.com/aravindhms/unixutils)
-> **The Ultimate Browser-Based Unix Sandbox & Developer Toolkit**
+### 🪪 [id-photo-maker](https://github.com/aravindhms/id-photo-maker) · [Live Demo](https://id-photo-maker-six.vercel.app)
+> **100% client-side Passport & ID Photo Sheet Tiler with biometric guides and 300 DPI print export**
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Language-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Category-Unix%20Sandbox-5865F2?style=flat-square&logo=linux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Status-Active-success?style=flat-square" />
-</p>
-
-* 💻 **Interactive Shell Sandbox**: Provides a responsive web terminal interface mimicking Unix core directory operations and file systems.
-* ⚙️ **Developer Utility Suite**: Houses client-side text manipulation utilities, diagnostic encoders, and conversion helpers.
-* 🌐 **Serverless Execution**: Built to run entirely in-browser, ensuring complete workspace privacy with zero data egress.
+* ✂️ **Biometric Guides**: Crop portrait photos to official ID standards, entirely in the browser.
+* 🖨️ **Print Sheets**: Tile crisp 300 DPI copies onto A5, 4×6 in and A4 sheets.
+* 🔒 **Private by Design**: No uploads — photos never leave your device.
 
 ---
 
-### 📟 [terminaldecoder](https://github.com/aravindhms/terminaldecoder)
-> **Interactive CLI parser to decode any terminal pipeline or query**
+### 📸 [instaclean](https://github.com/aravindhms/instaclean) · [Live Demo](https://instaclean-nu.vercel.app/)
+> **Find who doesn't follow you back on Instagram — 100% private, no login, no scraping**
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Language-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Category-CLI%20Tool-00C7B7?style=flat-square" />
-  <img src="https://img.shields.io/badge/Status-Active-success?style=flat-square" />
-</p>
-
-* 🔍 **Command Explanation**: Parses complex command lines into descriptive, accessible natural-language breakdowns.
-* 📦 **Ecosystem Coverage**: Supports arguments across standard utilities like `docker`, `kubectl` (Kubernetes), `git`, and `terraform`.
-* 💡 **Sysadmin Reference**: Serves as a diagnostic and educational tool for developers to master DevOps command lines.
+* 📥 **Data Export Based**: Drop your Instagram data export ZIP and get the full picture.
+* 🔒 **Zero Risk**: Runs locally in your browser — no bots, no password, no scraping.
+* 📊 **Clear Results**: Mutuals, non-followers and accounts you don't follow back.
 
 ---
 
-### 📊 [sd-dashboard](https://github.com/aravindhms/sd-dashboard)
+### 📐 [paperpatterns](https://github.com/aravindhms/paperpatterns) · [Live Demo](https://paperpatterns.vercel.app)
+> **Modern, zero-dependency vector graph paper, assignment borders, and grid generator**
+
+* 🎨 **91 Patterns**: Graph paper, grids, tilings, music staff, borders and more.
+* 📄 **True-Scale Export**: PDF, SVG and PNG at 1:1 scale for direct printing.
+* ⚡ **Zero Dependencies**: Offline-first, single-page app with dark and light modes.
+
+---
+
+### 🗂️ [photosort-enhanced](https://github.com/aravindhms/photosort-enhanced)
+> **Fast, BLAKE3-verified cross-platform local photo & media organizer built with Rust, Tauri v2, and React**
+
+* 🦀 **Rust Core**: BLAKE3-verified sorting and duplicate detection for large libraries.
+* 📷 **EXIF Aware**: Organizes photos and media by capture metadata.
+* 🖥️ **Cross-Platform**: Desktop app for Windows, macOS and Linux.
+
+---
+
+### 📟 [terminaldecoder](https://github.com/aravindhms/terminaldecoder) · [Live Demo](https://terminaldecoder.vercel.app)
+> **Decode any terminal command — Unix · Git · Terraform · Docker · Kubernetes & more**
+
+* 🔍 **Command Explanation**: Parses complex command lines into plain-language breakdowns.
+* 📦 **Ecosystem Coverage**: Standard utilities plus `docker`, `kubectl`, `git` and `terraform`.
+* 💡 **Sysadmin Reference**: A diagnostic and learning tool for operations engineers.
+
+---
+
+### 📊 [sd-dashboard](https://github.com/aravindhms/sd-dashboard) · [Live Demo](https://sd-dashboard-delta.vercel.app)
 > **Real-time Production Support & SRE Operational Metrics Hub**
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Language-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Category-SRE%20Dashboard-4A90E2?style=flat-square&logo=chartjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Status-Active-success?style=flat-square" />
-</p>
-
-* 📈 **Live Incident Tracking**: Offers a unified, real-time metrics dashboard tailored for Production Support and SRE teams.
-* 📊 **KPI Visualization**: Harnesses interactive visual graphs to monitor key performance indicators and system metrics.
-* 🩺 **Centralized Health View**: Aggregates distributed telemetry to provide instant insights into overall ecosystem health.
-
----
-
-### 📸 [PhotoSort](https://github.com/aravindhms/PhotoSort)
-> **Automated Image & Photo Organizer powered by EXIF metadata**
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Language-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Category-Image%20Organizer-5865F2?style=flat-square&logo=image&logoColor=white" />
-  <img src="https://img.shields.io/badge/Status-Completed-success?style=flat-square" />
-</p>
-
-* ⚙️ **EXIF Data Extraction**: Automatically extracts metadata (creation date, time, camera model) to categorize media.
-* 🧹 **Duplicate Elimination**: Detects and filters out identical images to optimize storage footprints.
-* 📁 **Bulk Organization**: Ideal for photographers and anyone managing extensive media libraries.
-
----
-
-### 📦 [prod-support-automation-pack](https://github.com/aravindhms/prod-support-automation-pack)
-> **Automated operational scripts for L2 support operations**
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Language-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Category-L2%20Automation-28A745?style=flat-square" />
-  <img src="https://img.shields.io/badge/Status-Active-success?style=flat-square" />
-</p>
-
-* 🔍 **Log Parsers & Scrapers**: Rapidly scans application logs to pinpoint stack traces, slow database queries, and custom error patterns.
-* 🩺 **Automated Health Checks**: Routine diagnostic scripts to verify API/service availability and network latency metrics.
-* ⚙️ **ETL & Data Cleaning**: Automation scripts to safely perform routine database maintenance and backend jobs.
+* 📈 **Live Incident Tracking**: A unified metrics dashboard for Production Support and SRE teams.
+* 📊 **KPI Visualization**: Interactive graphs for system health and key indicators.
+* 🩺 **Centralized Health View**: Aggregates service telemetry into one operational view.
 
 ---
 
